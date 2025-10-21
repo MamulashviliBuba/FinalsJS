@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ELGUJA da GELA, wadi nela, aba deli dela</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <h1>Online Restaurant</h1>
+
+        <div class="burger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+
+        <ul class="navLinks">
+          <li>
+            <a href="./login.html" onclick="goToProfile()"
+              ><span><i class="fa-solid fa-right-to-bracket"></i></span
+            ></a>
+          </li>
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./cart.html">Cart</a></li>
+        </ul>
+
+        <span class="productCounter">0</span>
+      </nav>
+    </header>
+    <main>
+      <section class="firstSection">
+        <h2>You Order We Make It.</h2>
+      </section>
+      <section class="shopList">
+        <div class="categoryFilter">
+          <h2>Categories</h2>
+          <ul class="mainFilter">
+            <li onclick="cardShop()" class="liButton">All</li>
+          </ul>
+        </div>
+        <div class="container">
+          <div class="miniFilter">
+            <form class="filterCard">
+              <div class="upper">
+                <p>Filter</p>
+                <i class="fa-solid fa-filter"></i>
+              </div>
+              <div class="range">
+                <label for="spiceSlider"
+                  >Spiciness: <span id="spiceValue">0</span></label
+                >
+                <input
+                  type="range"
+                  value="0"
+                  min="0"
+                  max="4"
+                  step="1"
+                  id="spiceSlider"
+                />
+              </div>
+
+              <label for="noNutsCheck" class="checkbox">
+                <input type="checkbox" id="noNutsCheck" /> No Nuts
+              </label>
+              <label for="vegCheck" class="checkbox">
+                <input type="checkbox" id="vegCheck" value="true" /> Vegetarian
+                Only
+              </label>
+              <div class="btnsFilter">
+                <button
+                  id="resetBtn"
+                  onclick="cardShop()"
+                  class="filterButtons"
+                >
+                  Reset
+                </button>
+                <button id="applyBtn" class="filterButtons">Apply</button>
+              </div>
+            </form>
+          </div>
+          <div class="shopCards"></div>
+        </div>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

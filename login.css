@@ -1,0 +1,205 @@
+@import url("https://fonts.googleapis.com/css2?family=Archivo+Black&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Lobster&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Raleway", sans-serif;
+}
+
+header nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  background-color: #662222;
+  color: white;
+  position: relative;
+}
+header nav h1 {
+  font-family: "Lobster", sans-serif;
+  font-size: 28px;
+}
+header nav .burger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+}
+header nav .burger span {
+  width: 25px;
+  height: 3px;
+  background-color: white;
+  display: block;
+}
+header nav .navLinks {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+header nav .navLinks li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+header nav .productCounter {
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  background-color: #f5daa7;
+  color: #662222;
+  padding: 5px 10px;
+  border-radius: 50%;
+  font-weight: bold;
+}
+
+main .registerSection {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  background-image: url("./Pictures/bg2.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 20px;
+}
+main .registerSection .registerForm,
+main .registerSection .logInForm {
+  background-color: #fff;
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2);
+}
+main .registerSection .registerForm {
+  width: 50%;
+}
+main .registerSection .registerForm .form {
+  display: flex;
+  gap: 20px;
+}
+main .registerSection .registerForm .form .left,
+main .registerSection .registerForm .form .right {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+}
+main .registerSection .registerForm .form .sex {
+  display: flex;
+  gap: 20px;
+  margin-top: 10px;
+}
+main .registerSection .logInForm {
+  width: 25%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+main .registerSection .form .right .sex {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+main .registerSection .genderField {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+main .registerSection .field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+main .registerSection .field label {
+  font-size: 16px;
+}
+main .registerSection .field input {
+  height: 40px;
+  border-radius: 10px;
+  border: 1px solid black;
+  padding: 5px 10px;
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+main .registerSection .submitbtn {
+  margin-top: 10px;
+  height: 50px;
+  width: 100%;
+  color: white;
+  background-color: #662222;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+main .registerSection .submitbtn:hover {
+  color: #662222;
+  background-color: transparent;
+  border: 1px solid #662222;
+}
+
+@media screen and (max-width: 1200px) {
+  main .registerSection {
+    gap: 30px;
+  }
+  main .registerSection .registerForm {
+    width: 55%;
+  }
+  main .registerSection .logInForm {
+    width: 30%;
+  }
+}
+@media screen and (max-width: 1100px) {
+  main .registerSection {
+    display: flex;
+    flex-direction: column;
+  }
+  main .registerSection .registerForm {
+    width: 80%;
+  }
+  main .registerSection .logInForm {
+    width: 80%;
+  }
+}
+@media screen and (max-width: 920px) {
+  main .registerSection {
+    flex-direction: column;
+    gap: 20px;
+    height: 150vh;
+  }
+  main .registerSection .registerForm {
+    width: 90%;
+  }
+  main .registerSection .registerForm .form {
+    flex-direction: column;
+    width: 100%;
+  }
+  main .registerSection .registerForm .form .left {
+    width: 100%;
+  }
+  main .registerSection .registerForm .form .right {
+    width: 100%;
+  }
+  main .registerSection .registerForm .sex {
+    justify-content: flex-start;
+  }
+  main .registerSection .logInForm {
+    width: 90%;
+  }
+}
+@media screen and (max-width: 576px) {
+  .registerSection .registerForm {
+    width: 95%;
+    padding: 15px;
+  }
+  .registerSection .logInForm {
+    width: 95%;
+    padding: 15px;
+  }
+}/*# sourceMappingURL=login.css.map */

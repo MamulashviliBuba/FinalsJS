@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="./login.css" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <h1>Online Restaurant</h1>
+
+        <div class="burger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+
+        <ul class="navLinks">
+          <li>
+            <a href="./login.html" onclick="goToProfile()"
+              ><span><i class="fa-solid fa-right-to-bracket"></i></span
+            ></a>
+          </li>
+          <li><a href="./profile.html">Profile</a></li>
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./cart.html">Cart</a></li>
+        </ul>
+
+        <span class="productCounter">0</span>
+      </nav>
+    </header>
+
+    <main>
+      <section class="registerSection">
+        <div class="registerForm">
+          <form onsubmit="register(event)">
+            <div class="form">
+              <div class="left">
+                <div class="field">
+                  <label for="">First Name</label>
+                  <input name="firstName" type="text" />
+                </div>
+                <div class="field">
+                  <label for="">Last Name</label>
+                  <input name="lastName" type="text" />
+                </div>
+                <div class="field">
+                  <label for="">Age</label>
+                  <input name="age" type="text" />
+                </div>
+                <div class="field">
+                  <label for="">Email</label>
+                  <input name="email" type="email" />
+                </div>
+                <div class="field">
+                  <label for="">Password</label>
+                  <input name="password" type="password" />
+                </div>
+              </div>
+              <div class="right">
+                <div class="field">
+                  <label for="">Address</label>
+                  <input name="address" type="text" />
+                </div>
+                <div class="field">
+                  <label for="">Phone</label>
+                  <input name="phone" type="text" />
+                </div>
+                <div class="field">
+                  <label for="">Postal Code</label>
+                  <input name="zipcode" type="text" />
+                </div>
+                <div class="field">
+                  <label for="">Avatar</label>
+                  <input name="avatar" type="text" />
+                </div>
+                <div class="field sex">
+                  <div class="genderField">
+                    <input type="radio" name="gender" value="MALE" id="" />
+                    <label for="">Male</label>
+                  </div>
+                  <div class="genderField">
+                    <input type="radio" name="gender" value="FEMALE" id="" />
+                    <label for="">Female</label>
+                  </div>
+                  <div class="genderField">
+                    <input type="radio" name="gender" value="OTHER" id="" />
+                    <label for="">Other</label>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <button type="submit" class="submitbtn">REGISTER</button>
+          </form>
+        </div>
+        <div class="logInForm">
+          <form onsubmit="login(event)">
+            <div class="field">
+              <label for="">Email</label>
+              <input name="email" type="email" />
+            </div>
+            <div class="field">
+              <label for="">Password</label>
+              <input name="password" type="password" />
+            </div>
+            <button type="submit" class="submitbtn">LOGIN</button>
+          </form>
+        </div>
+      </section>
+    </main>
+    
+    <script src="https://cdn.jsdelivr.net/npm/js-cookie@3.0.5/dist/js.cookie.min.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,29 @@
+@import url("https://fonts.googleapis.com/css2?family=Archivo+Black&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Lobster&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+@mixin ArchivoBlack {
+  font-family: "Archivo Black", sans-serif;
+}
+
+@mixin Lobster {
+  font-family: "Lobster", sans-serif;
+}
+
+@mixin Raleway {
+  font-family: "Raleway", sans-serif;
+}
+
+$mainColor: #662222;
+$secondaryColor: #f5daa7;
+$thirdColor: #842a3b;
+
+img{
+    width: 500px;
+    
+}
